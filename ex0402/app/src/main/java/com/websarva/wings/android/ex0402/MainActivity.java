@@ -1,4 +1,3 @@
-
 package com.websarva.wings.android.ex0402;
 
 import android.os.Bundle;
@@ -67,8 +66,9 @@ public class MainActivity extends AppCompatActivity {
             isSongSelected = true;
             isPlaying = true;
 
+            // ここを修正
             Toast.makeText(MainActivity.this,
-                    R.string.toast_play,
+                    "\"" + song + "\"を再生します",
                     Toast.LENGTH_SHORT).show();
         }
     }
@@ -102,8 +102,11 @@ public class MainActivity extends AppCompatActivity {
                 btPlayPause.setText(R.string.bt_pause);
                 isPlaying = true;
 
+                TextView tvSongName = findViewById(R.id.tvSongName);
+
+                // ここも修正
                 Toast.makeText(MainActivity.this,
-                        R.string.toast_play,
+                        "\"" + tvSongName.getText() + "\"を再生します",
                         Toast.LENGTH_SHORT).show();
             }
         }
