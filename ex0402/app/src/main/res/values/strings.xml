@@ -1,0 +1,26 @@
+
+<resources>
+    <string name="app_name">Ex0402</string>
+
+    <string name="tv_song_name">曲名を選択してください</string>
+
+    <string name="bt_play">▶</string>
+    <string name="bt_pause">||</string>
+
+    <string-array name="song_list">
+        <item>Big Bang Bang Boom</item>
+        <item>明日への扉</item>
+        <item>春よ、来い</item>
+        <item>栄光の架橋</item>
+        <item>小さな恋のうた</item>
+        <item>チェリー</item>
+        <item>奏</item>
+        <item>世界に一つだけの花</item>
+        <item>ハナミズキ</item>
+        <item>さくら</item>
+    </string-array>
+
+    <string name="toast_play">曲を再生します</string>
+    <string name="toast_pause">一時停止しました</string>
+    <string name="toast_select">曲名を選択してください</string>
+</resources>
